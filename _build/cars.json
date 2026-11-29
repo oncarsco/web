@@ -15,19 +15,19 @@
   "notas": "Soat Abril 2027 \nsin repintadoos"
  },
  {
-  "id": "MCO-4264387890",
-  "marca": "Chevrolet",
-  "modelo": "Tracker 1.8 Ls At",
+  "id": "MCO-2405924319",
+  "marca": "Ford",
+  "modelo": "Escape 2.0 Se 4x2",
   "anio": 2019,
-  "km": 69000,
-  "precio": 45000000,
+  "km": 71000,
+  "precio": 62900000,
   "tipo": "SUV / Camioneta",
   "comb": "Gasolina",
   "trans": "Automática",
-  "url": "https://carro.mercadolibre.com.co/MCO-4264387890-chevrolet-tracker-18-ls-at-_JM",
-  "foto": "fotos/hq/MCO-4264387890.jpg",
-  "orden": 20260815,
-  "notas": "Soat julio 2027 y tecno"
+  "url": "https://carro.mercadolibre.com.co/MCO-2405924319-ford-escape-20-se-4x2-_JM",
+  "foto": "fotos/hq/MCO-2405924319.jpg",
+  "orden": 20261129,
+  "notas": ""
  },
  {
   "id": "MCO-2403623387",
@@ -43,6 +43,21 @@
   "foto": "fotos/hq/MCO-2403623387.jpg",
   "orden": 20261129,
   "notas": ""
+ },
+ {
+  "id": "MCO-4264387890",
+  "marca": "Chevrolet",
+  "modelo": "Tracker 1.8 Ls At",
+  "anio": 2019,
+  "km": 69000,
+  "precio": 45000000,
+  "tipo": "SUV / Camioneta",
+  "comb": "Gasolina",
+  "trans": "Automática",
+  "url": "https://carro.mercadolibre.com.co/MCO-4264387890-chevrolet-tracker-18-ls-at-_JM",
+  "foto": "fotos/hq/MCO-4264387890.jpg",
+  "orden": 20260815,
+  "notas": "Soat julio 2027 y tecno"
  },
  {
   "id": "MCO-4264364340",
@@ -493,5 +508,35 @@
   "foto": "fotos/hq/MCO-4551685812.jpg",
   "orden": 20261017,
   "notas": "Soat enero 2027\nSin repintados ni reclamaciones"
+ },
+ {
+  "id": "MCO-2406389233",
+  "marca": "Toyota",
+  "modelo": "Corolla Cross 1.8 Seg",
+  "anio": 2022,
+  "km": 48000,
+  "precio": 118900000,
+  "tipo": "SUV / Camioneta",
+  "comb": "Híbrido",
+  "trans": "Automática",
+  "url": "https://carro.mercadolibre.com.co/MCO-2406389233-toyota-corolla-cross-2022-hybrid-_JM",
+  "foto": "fotos/hq/MCO-2406389233.jpg",
+  "orden": 20261129,
+  "notas": ""
+ },
+ {
+  "id": "MCO-2406494543",
+  "marca": "Chery",
+  "modelo": "Icar 03 0.0 Awd (69,77kwh)",
+  "anio": 2026,
+  "km": 3500,
+  "precio": 124900000,
+  "tipo": "SUV / Camioneta",
+  "comb": "Eléctrico",
+  "trans": "Automática",
+  "url": "https://carro.mercadolibre.com.co/MCO-2406494543-chery-icar-03-00-awd-6977kwh-_JM",
+  "foto": "fotos/hq/MCO-2406494543.jpg",
+  "orden": 20261129,
+  "notas": ""
  }
 ]

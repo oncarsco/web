@@ -776,5 +776,141 @@
 "Airbag para conductor y pasajero",
 "Aire acondicionado"
 ]
+},
+"MCO-2405924319": {
+"f": [
+"766453-MCO122724578905_112026",
+"648145-MCO120932968404_112026",
+"792201-MCO122723903549_112026",
+"680108-MCO120933264926_112026",
+"812849-MCO122724960705_112026",
+"639434-MCO122724960747_112026",
+"982161-MCO122724902727_112026",
+"824485-MCO122724519645_112026"
+],
+"d": "Ford Escape 2019, usada, 71.000 km. Camioneta blanca 2.0 SE 4x2, con motor 2.0 de 245 hp, transmisión automática y dirección electroasistida. Tiene 5 puertas, capacidad para 5 pasajeros, gasolina, ABS, aire acondicionado, GPS y airbag de pasajero.",
+"v": "2.0 Se 4x2",
+"co": "Blanco",
+"hp": "245 hp",
+"tr": "4x2",
+"pa": "5",
+"pl": "3",
+"eq": [
+"Airbag para conductor y pasajero",
+"Aire acondicionado",
+"Frenos ABS"
+]
+},
+"MCO-2406389233": {
+"f": [
+"646730-MCO122736930339_112026",
+"682153-MCO122736930363_112026",
+"613063-MCO122737345671_112026",
+"856208-MCO122736404325_112026",
+"818172-MCO122736110999_112026",
+"641187-MCO122736930453_112026",
+"777058-MCO120944347944_112026",
+"992519-MCO122736111099_112026"
+],
+"d": "Toyota Corolla Cross 2022, usado, 48.000 km. SUV blanca híbrida con motor 1.8 y transmisión automática, tracción delantera y dirección electroasistida. Cuenta con 5 puertas, ABS, control de estabilidad, cámara de reversa y techo corredizo. Pensada para uso diario.",
+"v": "1.8 SEG",
+"co": "Blanco",
+"hp": "170 hp",
+"tr": "Delantera",
+"pa": "5",
+"pl": "9",
+"ud": "Sí",
+"eq": [
+"AM/FM",
+"Airbag conductor",
+"Airbag para conductor y pasajero",
+"Aire acondicionado",
+"Alarma",
+"Alarma de luces encendidas",
+"Bluetooth",
+"Cierre automático de vidrios",
+"Cierre centralizado de puertas",
+"Climatizador",
+"Comando remoto para radio en el volante",
+"Computadora de abordo",
+"Con cámara de reversa",
+"Control de estabilidad",
+"Defensa delantera",
+"Desempañador trasero",
+"Entrada USB",
+"Entrada auxiliar",
+"Faros antinieblas traseros",
+"Frenos ABS",
+"Limpia/lava luneta",
+"Llantas de aleación",
+"Luces con regulación automática",
+"Piloto automático",
+"Porta equipaje en techo",
+"Porta vasos",
+"Reproductor de MP3",
+"Sensor de lluvia",
+"Sensor de parqueo",
+"Soporte para llanta de repuesto",
+"Tapizado de cuero",
+"Techo corredizo",
+"Tercera luz de freno led",
+"Vidrios eléctricos"
+]
+},
+"MCO-2406494543": {
+"f": [
+"808794-MCO122739125525_112026",
+"930455-MCO122739866017_112026",
+"602194-MCO120947071806_112026",
+"695673-MCO122738801447_112026",
+"751048-MCO122739659985_112026",
+"699535-MCO122739866169_112026",
+"622983-MCO122738654135_112026",
+"999146-MCO120947688704_112026"
+],
+"d": "Chery Icar 03 2026 usado, 3500 km. Vehículo blanco, eléctrico, con motor 0.0 y transmisión automática. Tiene tracción 4x4, 5 puertas y capacidad para 5 pasajeros; es adecuado para recorridos diarios y uso familiar.",
+"v": "0.0 Awd (69,77Kwh)",
+"co": "Blanco",
+"hp": "275 hp",
+"tr": "4x4",
+"pa": "5",
+"ud": "Sí",
+"eq": [
+"Aire acondicionado",
+"Control de estabilidad",
+"Frenos ABS",
+"Tracción ASR"
+]
+},
+"MCO-2403623387": {
+"f": [
+"982585-MCO120864189584_112026",
+"632002-MCO122653185839_112026",
+"699104-MCO120864633406_112026",
+"773302-MCO122653185899_112026",
+"639707-MCO122653185921_112026",
+"733047-MCO122653185997_112026",
+"991013-MCO120864277990_112026",
+"889448-MCO120864633644_112026"
+],
+"d": "Ford Fiesta 2013, usado, 117000 km. Versión 1.6 Sportback Mecánica, color blanco, de un solo dueño, con motor 1.6 gasolina de 120 hp y transmisión mecánica.\n\nCuenta con dirección hidráulica, ABS, airbags de conductor y pasajero, aire acondicionado, vidrios eléctricos y Bluetooth. Ideal para uso urbano y diario.",
+"v": "1.6 Sportback Mecánica",
+"co": "Blanco",
+"hp": "120 hp",
+"tr": "Delantera",
+"pa": "5",
+"pl": "6",
+"ud": "Sí",
+"eq": [
+"Airbag conductor",
+"Airbag para conductor y pasajero",
+"Aire acondicionado",
+"Bluetooth",
+"Cierre centralizado de puertas",
+"Entrada auxiliar",
+"Frenos ABS",
+"Llantas de aleación",
+"Vidrios eléctricos"
+]
 }
 }
