@@ -912,5 +912,28 @@
 "Llantas de aleación",
 "Vidrios eléctricos"
 ]
+},
+"MCO-4688004942": {
+"f": [
+"992004-MCO121032824894_112026",
+"794295-MCO121031644752_112026",
+"928234-MCO122826944375_112026",
+"732799-MCO122826587985_112026",
+"721873-MCO122827002233_112026",
+"938288-MCO122827002269_112026",
+"965399-MCO122827121571_112026",
+"624818-MCO122827002239_112026"
+],
+"d": "Ford Bronco Sport 2021, usado, 62000 km, versión Wildtrak, color gris. Motor 2.0 EcoBoost de 250 hp, transmisión automática de 8 velocidades y tracción 4x4.\n\nCamioneta para 5 pasajeros, pensada para ciudad y trayectos fuera de ella.",
+"v": "2.0 Ecoboost Wildtrak 4X4",
+"co": "Gris",
+"hp": "250 hp",
+"tr": "4x4",
+"pa": "5",
+"pl": "5",
+"eq": [
+"Aire acondicionado",
+"Frenos ABS"
+]
 }
 }
