@@ -9,8 +9,12 @@ for c in out: assert os.path.exists(R+c['foto']),'falta foto '+c['foto']
 upd=sys.argv[1]
 sys.path.insert(0,B); import detalle, shutil, analitica
 GA=analitica.ga_id(B); FB=analitica.fb_id(B)
+# Llaves: cada publicación de Mercado Libre (actual o vieja) -> id original del carro en OnCars OS.
+# Así el enlace de un carro no cambia cuando se republica. Lo mantiene la tarea de republicación.
+LL=json.load(open(B+'llaves.json')) if os.path.exists(B+'llaves.json') else {}
+for c in out: c['key']=LL.get(c['id'],c['id'])
 for c in out: c['p']=detalle.slug(c)
-pub=[{k:v for k,v in c.items() if k!='notas'} for c in out]
+pub=[{k:v for k,v in c.items() if k not in('notas','key')} for c in out]
 tpl=open(B+'template.html').read()
 t=tpl.replace('/*CARS*/[]',json.dumps(pub,ensure_ascii=False)).replace('/*UPDATED*/',upd).replace('</head>',analitica.snippet(GA)+analitica.pixel(FB)+'</head>',1)
 SITE='https://oncarsco.com/'
@@ -59,7 +63,13 @@ for c in out:
     os.makedirs(R+'carro/'+sl,exist_ok=True); open(R+'carro/'+sl+'/index.html','w').write(h)
 sin=[c['id'] for c in out if c['id'] not in det]
 if sin: print('sin detalles de la publicación:',' '.join(sin))
-open(R+'404.html','w').write('<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Este carro ya no está disponible | OnCars</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="4;url=/#carros"><style>body{margin:0;background:#0D0D0D;color:#EDEDED;font:17px/1.5 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;text-align:center;padding:24px}a{color:#0D0D0D;background:#F5C643;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700;display:inline-block;margin-top:16px}</style></head><body><div><img src="/img/logo.png" alt="OnCars" style="height:44px;margin:0 auto 18px"><h1 style="font-size:22px;margin:0">Este carro ya no está disponible</h1><p style="color:#BFBFBF">Puede que ya se haya vendido. Mira los carros que tenemos hoy.</p><a href="/#carros">Ver carros disponibles</a></div></body></html>')
+# Enlaces viejos (publicación anterior o nombre distinto): si el número de la publicación es de un carro disponible, redirige a su página.
+RUT={}
+for c in out:
+    for m in {c['id'],c['key']}|{k for k,v in LL.items() if v==c['key']}:
+        RUT[m.split('-')[-1]]='/carro/'+c['p']+'/'
+RED='<script>(function(){var r='+json.dumps(RUT)+';var m=location.pathname.match(/mco-?(\\d{8,12})/i);if(m&&r[m[1]]&&location.pathname!==r[m[1]]){location.replace(r[m[1]]+location.search);return}setTimeout(function(){location.href="/#carros"},4000)})()</script>'
+open(R+'404.html','w').write('<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Este carro ya no está disponible | OnCars</title><meta name="robots" content="noindex">'+RED+'<style>body{margin:0;background:#0D0D0D;color:#EDEDED;font:17px/1.5 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;text-align:center;padding:24px}a{color:#0D0D0D;background:#F5C643;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700;display:inline-block;margin-top:16px}</style></head><body><div><img src="/img/logo.png" alt="OnCars" style="height:44px;margin:0 auto 18px"><h1 style="font-size:22px;margin:0">Este carro ya no está disponible</h1><p style="color:#BFBFBF">Puede que ya se haya vendido. Mira los carros que tenemos hoy.</p><a href="/#carros">Ver carros disponibles</a></div></body></html>')
 urls=[(SITE,'1.0','daily')]+[(SITE+'carro/'+c['p']+'/','0.8','weekly') for c in out]
 open(R+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{u}</loc><lastmod>{date.today()}</lastmod><changefreq>{f}</changefreq><priority>{p}</priority></url>' for u,p,f in urls)+'</urlset>\n')
 open(R+'robots.txt','w').write(f'User-agent: *\nAllow: /\nDisallow: /informes/\nDisallow: /_informes/\nSitemap: {SITE}sitemap.xml\n')
