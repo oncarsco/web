@@ -1,0 +1,36 @@
+{
+ "id": "EJEMPLO-001", "fecha": "2026-12-09", "cliente": "Cliente de ejemplo", "nivel": "Asesoría de compra",
+ "carro": {"marca": "Toyota", "modelo": "Corolla Cross", "version": "XEI Híbrido", "anio": 2022, "km": 48000,
+           "transmision": "Automática", "combustible": "Híbrido", "ciudad": "Medellín"},
+ "precioPedido": 98.0,
+ "mercado": {"n": 14, "a25": 91.0, "med": 92.5, "a75": 95.0, "c": [
+   {"version": "XEI Híbrido", "anio": 2022, "km": 41000, "ciudad": "Medellín", "precio": 94.9},
+   {"version": "XEI Híbrido", "anio": 2022, "km": 55000, "ciudad": "Envigado", "precio": 91.5},
+   {"version": "XEI Híbrido", "anio": 2021, "km": 62000, "ciudad": "Bogotá", "precio": 88.9},
+   {"version": "XEI Híbrido", "anio": 2023, "km": 30000, "ciudad": "Medellín", "precio": 99.5},
+   {"version": "SEG Híbrido", "anio": 2022, "km": 47000, "ciudad": "Rionegro", "precio": 97.0},
+   {"version": "XEI Híbrido", "anio": 2022, "km": 50000, "ciudad": "Cali", "precio": 92.0}]},
+ "historial": [
+   {"item": "Reclamaciones a aseguradoras", "estado": "ok", "detalle": "Sin reclamaciones registradas."},
+   {"item": "Kilometraje reportado", "estado": "ok", "detalle": "Coherente con las revisiones técnico-mecánicas."},
+   {"item": "Número de dueños", "estado": "ok", "detalle": "Un dueño desde nuevo."},
+   {"item": "Reporte de hurto", "estado": "ok", "detalle": "Sin reportes."}],
+ "papeles": [
+   {"item": "Prenda o limitaciones", "estado": "ok", "detalle": "Sin prenda ni limitaciones en el RUNT."},
+   {"item": "SOAT y técnico-mecánica", "estado": "ok", "detalle": "Vigentes."},
+   {"item": "Impuesto vehicular", "estado": "ok", "detalle": "Pagado."},
+   {"item": "Comparendos del propietario", "estado": "ok", "detalle": "Sin comparendos pendientes en el SIMIT."}],
+ "revision": [
+   {"item": "Carrocería y pintura", "estado": "ok", "detalle": "Pintura original en todas las piezas."},
+   {"item": "Llantas", "estado": "alerta", "detalle": "Las cuatro con desgaste alto; hay que cambiarlas pronto."},
+   {"item": "Interior y tablero", "estado": "ok", "detalle": "Desgaste coherente con el kilometraje; sin testigos encendidos."},
+   {"item": "Prueba de manejo", "estado": "ok", "detalle": "Caja, frenos y suspensión sin novedades."}],
+ "argumentos": [
+   "El precio pedido está $5.500.000 por encima del precio justo del mercado.",
+   "Hay carros iguales publicados en Medellín y Envigado entre $91,5 y $94,9 millones.",
+   "Las cuatro llantas hay que cambiarlas pronto: es un gasto que conviene descontar del precio."],
+ "pasos": [
+   "Te acompañamos a hacer la oferta. Si el vendedor acepta, coordinamos el peritaje antes de pagar.",
+   "Antes de entregar el dinero confirmamos que el traspaso quede radicado a tu nombre.",
+   "Si quieres, te cotizamos el crédito y el seguro con nuestros aliados para que compares."]
+}
