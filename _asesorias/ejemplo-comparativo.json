@@ -1,0 +1,38 @@
+{
+ "id": "EJEMPLO-C01",
+ "fecha": "2026-12-09",
+ "cliente": "Cliente de ejemplo",
+ "nivel": "Asesoría de compra",
+ "perfil": {
+  "presupuesto": 95.0,
+  "pago": "Contado y una parte con crédito",
+  "uso": "Ciudad entre semana y viajes en familia",
+  "prioridades": [
+   "Bajo consumo",
+   "Espacio para cuatro",
+   "Mantenimiento económico"
+  ]
+ },
+ "opciones": [
+  {
+   "caso": "ejemplo.json",
+   "encaje": 5,
+   "nota": "Híbrido: el consumo más bajo de las tres. Espacio cómodo para cuatro."
+  },
+  {
+   "caso": "ejemplo-2.json",
+   "encaje": 3,
+   "nota": "Muy buen manejo, pero el espacio atrás y el baúl son los más pequeños."
+  },
+  {
+   "caso": "ejemplo-3.json",
+   "encaje": 3,
+   "nota": "Buen espacio, pero el consumo es el más alto de las tres."
+  }
+ ],
+ "pasos": [
+  "Hacemos la oferta por el Corolla Cross con su precio justo, $90.900.000, y le mostramos al vendedor el dictamen.",
+  "Si no acepta, la Mazda CX-30 es una buena segunda opción: su precio ya es justo.",
+  "Antes de pagar coordinamos el peritaje y te acompañamos al traspaso."
+ ]
+}

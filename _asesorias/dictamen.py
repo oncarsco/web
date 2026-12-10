@@ -14,8 +14,11 @@ MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','sept
 b64 = lambda p: base64.b64encode(open(p, 'rb').read()).decode()
 e = html.escape
 
-# Reglas del veredicto (propuesta para validar entre los socios)
-UMBRAL_COMPRAR = 0.03   # hasta 3 % sobre el precio justo y sin alertas: comprar
+# Reglas del veredicto (propuesta para validar entre los socios).
+# El precio justo es el mismo para quien compra y para quien vende: lo que paga el mercado por este carro en su estado
+# real. Parte de la mediana de los comparables y descuenta solo lo que cuesta arreglar lo que encontramos (campo "costo"
+# de cada punto en Revisar). No hay una oferta aparte más baja.
+UMBRAL_COMPRAR = 0.03   # hasta 3 % sobre el precio justo: comprar
 UMBRAL_NEGOCIAR = 0.12  # hasta 12 % sobre el precio justo: negociar; más que eso: no comprar a ese precio
 
 def mill(v): return '$' + f"{round(v * 1e6):,}".replace(',', '.')
@@ -27,29 +30,35 @@ ESTADO = {'ok': ('Bien', 'ok'), 'alerta': ('Revisar', 'al'), 'riesgo': ('Riesgo'
 
 def veredicto(X):
     m = X['mercado']; p = X['precioPedido']
-    justo = m.get('justo') or m['med']
+    mercado = m['med']
     items = X.get('historial', []) + X.get('papeles', []) + X.get('revision', [])
     riesgos = [i for i in items if i['estado'] == 'riesgo']
     alertas = [i for i in items if i['estado'] == 'alerta']
+    ajustes = [(i.get('ajuste') or i['item'], i['costo']) for i in alertas if i.get('costo')]
+    justo = X.get('precioJusto') or round(mercado - sum(c for _, c in ajustes), 2)
     dif = (p - justo) / justo
+    porque = 'el valor de mercado' + (' menos ' + ' y '.join(f"{n[0].lower() + n[1:]} ({mill(c)})" for n, c in ajustes) if ajustes else '')
     if riesgos:
-        v, oferta = 'No comprar', None
-        razon = f"{riesgos[0]['item']}: {riesgos[0]['detalle']}"
-    elif dif <= UMBRAL_COMPRAR and not alertas:
-        v, oferta = 'Comprar', p
-        razon = 'El precio está en línea con el mercado y no encontramos alertas en el historial, los papeles ni la revisión.'
+        v = 'No comprar'
+        linea = 'No recomendamos seguir con este carro.'
+        d0 = riesgos[0]['detalle']; razon = f"{riesgos[0]['item']}: {d0[0].lower() + d0[1:]}"
+    elif dif <= UMBRAL_COMPRAR:
+        v = 'Comprar'
+        linea = f'El precio pedido, {mill(p)}, es justo.'
+        razon = ('Está en línea con el mercado' if dif >= -0.002 else f'Está {mill(justo - p)} por debajo del precio justo') + \
+                (' y no encontramos nada que haya que arreglar.' if not alertas else '. Lo que encontramos ya está reflejado en ese valor.')
     elif dif <= UMBRAL_NEGOCIAR:
         v = 'Negociar'
-        oferta = min(p, m['a25'] if alertas else justo)
-        razon = (f'Piden {mill(p - justo)} ({pct(dif)}) por encima del precio justo' if dif > 0 else 'El precio está en línea con el mercado')
-        razon += (f' y hay {len(alertas)} punto{"s" if len(alertas) > 1 else ""} por revisar que justifican pedir rebaja.' if alertas else '.')
+        linea = f'Un precio justo para los dos es {mill(justo)}.'
+        razon = f'Es {porque}. Hoy piden {mill(p - justo)} más ({pct(dif)}).'
     else:
-        v, oferta = 'No comprar a ese precio', justo
-        razon = f'Piden {mill(p - justo)} ({pct(dif)}) más que el precio justo. Solo vale la pena si el vendedor baja a {mill(justo)} o menos.'
+        v = 'No comprar a ese precio'
+        linea = f'Solo vale la pena si el precio baja a {mill(justo)}.'
+        razon = f'Es {porque}. Hoy piden {mill(p - justo)} más ({pct(dif)}), demasiado para cerrar la diferencia negociando.'
     v = X.get('veredicto') or v
-    if 'ofertaMax' in X: oferta = X['ofertaMax']
     if X.get('razon'): razon = X['razon']
-    return v, oferta, razon, justo, dif, len(riesgos), len(alertas)
+    return {'v': v, 'linea': linea, 'razon': razon, 'mercado': mercado, 'justo': justo, 'dif': dif,
+            'ajustes': ajustes, 'riesgos': len(riesgos), 'alertas': len(alertas)}
 
 def tabla(items):
     filas = ''.join(f"<tr><td>{e(i['item'])}</td><td><span class='st {ESTADO[i['estado']][1]}'>{ESTADO[i['estado']][0]}</span></td><td>{e(i['detalle'])}</td></tr>" for i in items)
@@ -61,23 +70,22 @@ def resumen(items):
 
 def pagina(X):
     c = X['carro']; m = X['mercado']; p = X['precioPedido']
-    v, oferta, razon, justo, dif, nr, na = veredicto(X)
+    V = veredicto(X); v, razon, justo, dif, mercado = V['v'], V['razon'], V['justo'], V['dif'], V['mercado']
     clase = 'buy' if v == 'Comprar' else ('neg' if v == 'Negociar' else 'no')
     titulo = f"{c['marca']} {c['modelo']} {c['anio']}"
     info = ' · '.join(x for x in [c.get('version'), km(c['km']), c.get('transmision'), c.get('combustible'), c.get('ciudad')] if x)
     # escala de precio
-    pts = [p, justo, m['a25'], m['a75']] + ([oferta] if oferta else [])
+    pts = [p, justo, mercado, m['a25'], m['a75']]
     lo, hi = min(pts) * 0.97, max(pts) * 1.03
     Xp = lambda val: (val - lo) / (hi - lo) * 100
     marks = (f"<div class='band' style='left:{Xp(m['a25']):.1f}%;width:{Xp(m['a75'])-Xp(m['a25']):.1f}%'></div>"
              f"<div class='mk cur' style='left:{Xp(p):.1f}%'><span>Precio pedido<br><b>{mill(p)}</b></span></div>"
-             f"<div class='mk fair' style='left:{Xp(justo):.1f}%'><span>Precio justo<br><b>{mill(justo)}</b></span></div>")
-    if oferta and v != 'Comprar' and abs(oferta - justo) > 0.05:
-        marks += f"<div class='mk off' style='left:{Xp(oferta):.1f}%'><span>Oferta máxima<br><b>{mill(oferta)}</b></span></div>"
-    if oferta is None: lineaof = 'No recomendamos hacer oferta.'
-    elif v == 'Comprar': lineaof = f'Se puede pagar el precio pedido: {mill(p)}.'
-    elif v == 'Negociar': lineaof = f'Ofrecer hasta {mill(oferta)}. Ahorro posible: {mill(p - oferta)}.'
-    else: lineaof = f'Solo si baja a {mill(oferta)} o menos.'
+             f"<div class='mk fair' style='left:{Xp(justo):.1f}%'><span>Precio justo para este carro<br><b>{mill(justo)}</b></span></div>")
+    if abs(mercado - justo) > 0.05:
+        marks += f"<div class='mk off' style='left:{Xp(mercado):.1f}%'><span>Valor de mercado<br><b>{mill(mercado)}</b></span></div>"
+    lineaof = V['linea']
+    aj = ''.join(f"<div><span>{e(n)}</span><b>−{mill(c)}</b></div>" for n, c in V['ajustes'])
+    oncars = X.get('deOnCars')
     hist, pap, rev = X.get('historial', []), X.get('papeles', []), X.get('revision', [])
     comps = ''.join(f"<tr><td>{e(x['version'])}</td><td>{x['anio']}</td><td>{km(x['km'])}</td><td>{e(x['ciudad'])}</td><td class=n>{mill(x['precio'])}</td></tr>" for x in m.get('c', [])[:8])
     args = ''.join(f'<li>{e(a)}</li>' for a in X.get('argumentos', []))
@@ -100,13 +108,13 @@ header.sm{{padding:7mm 14mm 6mm}}header.sm img{{height:10mm}}
 .big{{font:19pt/1.2 Mich;color:#F5C643;margin:1.5mm 0}}.verdict.buy .big{{color:#fff}}.verdict.no .big{{color:#FF8A7A}}
 .of{{font-size:10pt;font-weight:700;color:#fff;margin-bottom:1.5mm}}.sub{{font-size:9pt;color:#D9D9D9}}
 .facts{{flex:1;border:.3mm solid #D9D9D9;border-radius:3mm;padding:4mm 5mm;font-size:9pt}}
-.facts div{{display:flex;justify-content:space-between;gap:3mm;padding:1.1mm 0;border-bottom:.2mm solid #EEE}}.facts div:last-child{{border:0}}.facts b{{white-space:nowrap}}
+.facts div{{display:flex;justify-content:space-between;gap:3mm;padding:1.1mm 0;border-bottom:.2mm solid #EEE}}.facts div:last-child{{border:0}}.facts b{{white-space:nowrap}}.facts .tot{{border-top:.4mm solid #0D0D0D;font-weight:700}}
 h2{{font:9.5pt Mich;letter-spacing:.4px;margin:0 0 2.5mm}}.sec{{padding:6mm 14mm 0}}
 .scale{{position:relative;height:36mm;margin:2mm 3mm 0}}.axis{{position:absolute;top:12mm;left:0;right:0;height:1.2mm;background:#E6E6E6;border-radius:1mm}}
 .band{{position:absolute;top:10.6mm;height:4mm;background:#F5C643;opacity:.55;border-radius:1mm}}
 .mk{{position:absolute;top:8.5mm;width:0;height:7.5mm;border-left:.6mm solid #0D0D0D}}
 .mk span{{position:absolute;transform:translateX(-50%);white-space:nowrap;font-size:7.5pt;text-align:center;color:#595959;line-height:1.2}}.mk b{{color:#0D0D0D;font-size:8pt}}
-.cur span{{top:-8.2mm}}.fair span{{top:8.6mm}}.fair{{border-left-color:#595959}}.off{{border-left:.6mm dashed #B8860B}}.off span{{top:16.6mm}}.off b{{color:#8A6500}}
+.cur span{{top:-8.2mm}}.fair span{{top:8.6mm}}.fair{{border-left:.9mm solid #B8860B}}.fair b{{color:#8A6500}}.off{{border-left:.6mm dashed #8A8A8A}}.off span{{top:-8.2mm}}
 .leg{{font-size:7.5pt;color:#595959;margin:1mm 3mm 0}}.leg i{{display:inline-block;width:6mm;height:2.5mm;background:#F5C643;opacity:.55;vertical-align:middle;margin-right:1.5mm;border-radius:.5mm}}
 .sum{{display:flex;gap:3mm}}.sum div{{flex:1;border:.3mm solid #D9D9D9;border-radius:2.5mm;padding:3mm 3.5mm}}.sum b{{display:block;font:8.5pt Mich;margin-bottom:1mm}}.sum span{{font-size:9pt;color:#333}}
 .why{{font-size:9.2pt;color:#333;margin:0;padding-left:5mm}}.why li{{margin-bottom:1.2mm}}
@@ -120,10 +128,11 @@ footer.mini{{padding:3mm 14mm;font-size:7.5pt}}footer .sig{{color:#fff;font-size
 <div class="pg"><header><img src="data:image/png;base64,{logo}"><div class="r"><b>DICTAMEN ONCARS</b>Medellín, {flarga(X['fecha'])} · N.º {e(X['id'])}</div></header>
 <div class="car"><h1>{e(titulo)}</h1><div class="meta">{e(info)}</div><div class="for">Preparado para {e(X['cliente'])} · {e(X['nivel'])}</div></div>
 <div class="row"><div class="verdict {clase}"><div class="lbl">Nuestro veredicto</div><div class="big">{e(v.upper())}</div><div class="of">{e(lineaof)}</div><div class="sub">{e(razon)}</div></div>
-<div class="facts"><div><span>Precio pedido</span><b>{mill(p)}</b></div><div><span>Precio justo de mercado</span><b>{mill(justo)}</b></div>
-<div><span>Diferencia</span><b>{('+' if dif > 0 else '') + pct(dif)}</b></div><div><span>Rango del mercado</span><b>{mill(m['a25'])} – {mill(m['a75'])}</b></div><div><span>Comparables analizados</span><b>{m['n']}</b></div></div></div>
+<div class="facts"><div><span>Valor de mercado</span><b>{mill(mercado)}</b></div>{aj}
+<div class="tot"><span>Precio justo para este carro</span><b>{mill(justo)}</b></div><div><span>Precio pedido</span><b>{mill(p)}</b></div>
+<div><span>Diferencia</span><b>{(mill(p - justo) + ' más') if p - justo > 0.004 else ((mill(justo - p) + ' menos') if justo - p > 0.004 else 'Ninguna')}</b></div><div><span>Comparables analizados</span><b>{m['n']}</b></div></div></div>
 <div class="sec"><h2>EL PRECIO FRENTE AL MERCADO</h2><div class="scale"><div class="axis"></div>{marks}</div>
-<div class="leg"><i></i>Rango donde se publica la mitad central de los carros comparables, ajustados al año y kilometraje de este carro.</div></div>
+<div class="leg"><i></i>Rango donde se publica la mitad central de los carros comparables, ajustados al año y kilometraje de este carro. El valor de mercado es el punto medio.</div></div>
 <div class="sec"><h2>LO QUE ENCONTRAMOS</h2><div class="sum"><div><b>HISTORIAL</b><span>{resumen(hist)}</span></div><div><b>PAPELES</b><span>{resumen(pap)}</span></div><div><b>REVISIÓN EN PERSONA</b><span>{resumen(rev)}</span></div></div></div>
 <div class="sec"><h2>CÓMO NEGOCIARLO</h2><ul class="why">{args}</ul></div>
 <div class="sec"><h2>SIGUIENTES PASOS</h2><ul class="why">{pasos}</ul></div>
@@ -133,7 +142,7 @@ footer.mini{{padding:3mm 14mm;font-size:7.5pt}}footer .sig{{color:#fff;font-size
 <div class="sec"><h2>PAPELES</h2>{tabla(pap)}</div>
 <div class="sec"><h2>REVISIÓN EN PERSONA</h2>{tabla(rev)}</div>
 <div class="sec"><h2>CARROS COMPARABLES EN VENTA HOY</h2><table><tr><th>Versión</th><th>Año</th><th>Recorrido</th><th>Ciudad</th><th class=n>Precio</th></tr>{comps}</table></div>
-<div class="method">Cómo lo hicimos: precio de mercado con publicaciones activas en Mercado Libre Colombia del mismo modelo y versión, con un año de diferencia como máximo, ajustadas al año y kilometraje de este carro; son precios de publicación, no de cierre. Historial con informe por placa y consultas públicas en RUNT y SIMIT del {flarga(X['fecha'])}. La revisión en persona es visual y de manejo, y no reemplaza un peritaje mecánico. Este dictamen es una opinión profesional con la información disponible en esa fecha; la decisión de compra es tuya. OnCars no vende este carro ni recibe comisión de quien lo vende.</div>
+<div class="method">Cómo lo hicimos: precio de mercado con publicaciones activas en Mercado Libre Colombia del mismo modelo y versión, con un año de diferencia como máximo, ajustadas al año y kilometraje de este carro; son precios de publicación, no de cierre. Historial con informe por placa y consultas públicas en RUNT y SIMIT del {flarga(X['fecha'])}. La revisión en persona es visual y de manejo, y no reemplaza un peritaje mecánico. El precio justo es el mismo para quien compra y para quien vende: el valor de mercado menos el costo estimado de lo que hay que arreglar, con cotizaciones de referencia. Este dictamen es una opinión profesional con la información disponible en esa fecha; la decisión de compra es tuya. {'Este carro es del inventario de OnCars: si se vende, OnCars recibe su comisión del dueño, y por eso su precio justo se calcula con el mismo método que el de cualquier otro carro.' if oncars else 'OnCars no recibe comisión de quien vende este carro.'}</div>
 <footer><div class="sig">{sig}</div><div class="ct">OnCars · Concesionario virtual<br><b>316 627 9204</b> · oncarsco.com</div></footer></div>
 </body></html>"""
 
@@ -152,7 +161,7 @@ def generar(path):
                     f'--print-to-pdf={out + name}', 'file://' + tmp], capture_output=True, timeout=120)
     os.remove(tmp)
     v = veredicto(X)
-    return {'id': X['id'], 'archivo': out + name, 'ok': os.path.exists(out + name), 'veredicto': v[0], 'oferta': v[1]}
+    return {'id': X['id'], 'archivo': out + name, 'ok': os.path.exists(out + name), 'veredicto': v['v'], 'precioJusto': v['justo']}
 
 if __name__ == '__main__':
     for f in sys.argv[1:] or [B + 'ejemplo.json']:

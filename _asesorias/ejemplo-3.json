@@ -1,0 +1,115 @@
+{
+ "id": "EJEMPLO-003",
+ "fecha": "2026-12-09",
+ "cliente": "Cliente de ejemplo",
+ "nivel": "Asesoría de compra",
+ "carro": {
+  "marca": "Renault",
+  "modelo": "Duster",
+  "version": "Intens",
+  "anio": 2023,
+  "km": 25000,
+  "transmision": "Automática",
+  "combustible": "Gasolina",
+  "ciudad": "Bello"
+ },
+ "precioPedido": 79.0,
+ "mercado": {
+  "n": 21,
+  "a25": 77.0,
+  "med": 80.0,
+  "a75": 82.5,
+  "c": [
+   {
+    "version": "Intens",
+    "anio": 2023,
+    "km": 30000,
+    "ciudad": "Medellín",
+    "precio": 81.0
+   },
+   {
+    "version": "Intens",
+    "anio": 2023,
+    "km": 18000,
+    "ciudad": "Bogotá",
+    "precio": 83.9
+   },
+   {
+    "version": "Intens",
+    "anio": 2022,
+    "km": 41000,
+    "ciudad": "Medellín",
+    "precio": 76.5
+   },
+   {
+    "version": "Zen",
+    "anio": 2023,
+    "km": 27000,
+    "ciudad": "Itagüí",
+    "precio": 74.0
+   }
+  ]
+ },
+ "historial": [
+  {
+   "item": "Reclamaciones a aseguradoras",
+   "estado": "ok",
+   "detalle": "Sin reclamaciones registradas."
+  },
+  {
+   "item": "Kilometraje reportado",
+   "estado": "ok",
+   "detalle": "Coherente con las revisiones técnico-mecánicas."
+  },
+  {
+   "item": "Reporte de hurto",
+   "estado": "ok",
+   "detalle": "Sin reportes."
+  },
+  {
+   "item": "Número de dueños",
+   "estado": "ok",
+   "detalle": "Un dueño."
+  }
+ ],
+ "papeles": [
+  {
+   "item": "Prenda o limitaciones",
+   "estado": "riesgo",
+   "detalle": "Tiene prenda vigente a favor de una entidad financiera y el vendedor no tiene carta de levantamiento."
+  },
+  {
+   "item": "SOAT y técnico-mecánica",
+   "estado": "ok",
+   "detalle": "Vigentes."
+  },
+  {
+   "item": "Impuesto vehicular",
+   "estado": "ok",
+   "detalle": "Pagado."
+  }
+ ],
+ "revision": [
+  {
+   "item": "Carrocería y pintura",
+   "estado": "ok",
+   "detalle": "Sin novedades."
+  },
+  {
+   "item": "Llantas",
+   "estado": "ok",
+   "detalle": "Buen estado."
+  },
+  {
+   "item": "Prueba de manejo",
+   "estado": "ok",
+   "detalle": "Sin novedades."
+  }
+ ],
+ "argumentos": [
+  "Mientras la prenda no esté levantada, el carro no se puede traspasar a tu nombre."
+ ],
+ "pasos": [
+  "Si el vendedor paga el crédito y entrega la carta de levantamiento, lo volvemos a revisar sin costo."
+ ]
+}

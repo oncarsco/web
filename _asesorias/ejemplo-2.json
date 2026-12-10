@@ -1,0 +1,134 @@
+{
+ "id": "EJEMPLO-002",
+ "fecha": "2026-12-09",
+ "cliente": "Cliente de ejemplo",
+ "nivel": "Asesoría de compra",
+ "carro": {
+  "marca": "Mazda",
+  "modelo": "CX-30",
+  "version": "Touring",
+  "anio": 2022,
+  "km": 39000,
+  "transmision": "Automática",
+  "combustible": "Gasolina",
+  "ciudad": "Envigado"
+ },
+ "precioPedido": 89.0,
+ "mercado": {
+  "n": 18,
+  "a25": 87.5,
+  "med": 89.5,
+  "a75": 92.0,
+  "c": [
+   {
+    "version": "Touring",
+    "anio": 2022,
+    "km": 35000,
+    "ciudad": "Medellín",
+    "precio": 91.0
+   },
+   {
+    "version": "Touring",
+    "anio": 2022,
+    "km": 48000,
+    "ciudad": "Bogotá",
+    "precio": 87.9
+   },
+   {
+    "version": "Touring",
+    "anio": 2021,
+    "km": 52000,
+    "ciudad": "Medellín",
+    "precio": 85.0
+   },
+   {
+    "version": "Grand Touring",
+    "anio": 2022,
+    "km": 40000,
+    "ciudad": "Sabaneta",
+    "precio": 95.5
+   },
+   {
+    "version": "Touring",
+    "anio": 2023,
+    "km": 22000,
+    "ciudad": "Cali",
+    "precio": 96.0
+   }
+  ]
+ },
+ "historial": [
+  {
+   "item": "Reclamaciones a aseguradoras",
+   "estado": "ok",
+   "detalle": "Sin reclamaciones registradas."
+  },
+  {
+   "item": "Kilometraje reportado",
+   "estado": "ok",
+   "detalle": "Coherente con las revisiones técnico-mecánicas."
+  },
+  {
+   "item": "Reporte de hurto",
+   "estado": "ok",
+   "detalle": "Sin reportes."
+  },
+  {
+   "item": "Número de dueños",
+   "estado": "ok",
+   "detalle": "Dos dueños."
+  }
+ ],
+ "papeles": [
+  {
+   "item": "Prenda o limitaciones",
+   "estado": "ok",
+   "detalle": "Sin prenda ni limitaciones en el RUNT."
+  },
+  {
+   "item": "SOAT y técnico-mecánica",
+   "estado": "ok",
+   "detalle": "Vigentes."
+  },
+  {
+   "item": "Impuesto vehicular",
+   "estado": "ok",
+   "detalle": "Pagado."
+  },
+  {
+   "item": "Comparendos del propietario",
+   "estado": "ok",
+   "detalle": "Sin comparendos pendientes en el SIMIT."
+  }
+ ],
+ "revision": [
+  {
+   "item": "Carrocería y pintura",
+   "estado": "ok",
+   "detalle": "Pintura original; un rayón leve en la puerta trasera."
+  },
+  {
+   "item": "Llantas",
+   "estado": "ok",
+   "detalle": "Buen estado."
+  },
+  {
+   "item": "Interior y tablero",
+   "estado": "ok",
+   "detalle": "Sin testigos encendidos."
+  },
+  {
+   "item": "Prueba de manejo",
+   "estado": "ok",
+   "detalle": "Sin novedades."
+  }
+ ],
+ "argumentos": [
+  "El precio pedido está en línea con el mercado: no hace falta negociar fuerte.",
+  "Se puede pedir que incluyan el arreglo del rayón como gesto de cierre, sin presionar el precio."
+ ],
+ "pasos": [
+  "Si es tu opción, coordinamos el peritaje y el traspaso.",
+  "Si quieres, te cotizamos el crédito y el seguro con nuestros aliados."
+ ]
+}
