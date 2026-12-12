@@ -948,5 +948,30 @@
 "pl": "",
 "ud": "",
 "eq": []
+},
+"MCO-4727383480": {
+"f": [
+"842234-MCO121873737538_122026",
+"961237-MCO123709412033_122026",
+"858747-MCO121874745646_122026",
+"722695-MCO121873737574_122026",
+"954587-MCO121872849650_122026",
+"785745-MCO123709412029_122026",
+"956355-MCO123708285823_122026",
+"808380-MCO123708345151_122026"
+],
+"d": "Suzuki Swift 2023, usado, 42000 km, versión 1.2 Dzire. Sedán blanco de 4 puertas, con motor 1.2 de 85 hp, transmisión mecánica y tracción delantera. Cuenta con aire acondicionado, GPS, ABS y airbag de pasajero. Pensado para uso urbano y desplazamientos diarios.",
+"v": "1.2 Dzire",
+"co": "Blanco",
+"hp": "85 hp",
+"tr": "Delantera",
+"pa": "5",
+"pl": "6",
+"ud": "",
+"eq": [
+"Airbag para conductor y pasajero",
+"Aire acondicionado",
+"Frenos ABS"
+]
 }
 }
