@@ -119,6 +119,19 @@ section,#inicio{scroll-margin-top:68px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .card .ph{display:block;aspect-ratio:4/3;background:var(--surface-2);position:relative}
 .card .ph img{width:100%;height:100%;object-fit:cover}
+.card .sl{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.card .sl::-webkit-scrollbar{display:none}
+.card .sl>a{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:block;background:var(--surface-2)}
+.card .sl img{display:block}
+.card .cnt{position:absolute;right:10px;top:10px;background:rgba(13,13,13,.78);border-radius:999px;font-size:12px;padding:2px 9px;font-variant-numeric:tabular-nums;pointer-events:none}
+.card .dots{position:absolute;left:0;right:0;bottom:9px;display:flex;justify-content:center;gap:5px;pointer-events:none}
+.card .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.45);transition:background .2s,transform .2s}
+.card .dots i.on{background:#fff;transform:scale(1.25)}
+.card .nv{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(13,13,13,.72);color:#fff;font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center;opacity:0;transition:opacity .2s}
+.card .nv.pv{left:8px}.card .nv.nx{right:8px}
+.card .ph:hover .nv,.card .nv:focus-visible{opacity:1}
+.card .nv[disabled]{display:none}
+@media (hover:none){.card .nv{display:none}}
 .tag{position:absolute;left:10px;top:10px;background:rgba(13,13,13,.85);border:1px solid var(--line);border-radius:999px;font-size:12px;padding:3px 10px}
 .card .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h3{margin:0;font-size:17px;font-weight:600;line-height:1.3}
@@ -495,7 +508,7 @@ function render(){
   $('#clear').hidden=!act;
   $('#grid').innerHTML=r.length?r.slice(0,shown).map(c=>{
     const t=`${c.marca} ${c.modelo} ${c.anio}`;
-    return `<article class="card" data-id="${esc(c.id)}" data-name="${esc(t)}" data-price="${c.precio}"><a class="ph" href="carro/${esc(c.p)}/" aria-label="Ver detalles del ${esc(t)}"><img src="${esc(c.foto)}" alt="${esc(t)}" loading="lazy">${/H[ií]brido|El[eé]ctrico/.test(c.comb)?`<span class="tag">${esc(c.comb)}</span>`:''}</a>
+    return `<article class="card" data-id="${esc(c.id)}" data-name="${esc(t)}" data-price="${c.precio}"><div class="ph"><div class="sl"><a href="carro/${esc(c.p)}/" aria-label="Ver detalles del ${esc(t)}"><img src="${esc(c.foto)}" alt="${esc(t)}" loading="lazy"></a>${(c.g||[]).map((g,k)=>`<a href="carro/${esc(c.p)}/" tabindex="-1" aria-label="Foto ${k+2} del ${esc(t)}"><img data-src="https://http2.mlstatic.com/D_NQ_NP_${esc(g)}-O.webp" alt="${esc(t)}, foto ${k+2}"></a>`).join('')}</div>${/H[ií]brido|El[eé]ctrico/.test(c.comb)?`<span class="tag">${esc(c.comb)}</span>`:''}${c.g&&c.g.length?`<span class="cnt">1/${c.g.length+1}</span><div class="dots">${'<i></i>'.repeat(c.g.length+1).replace('<i>','<i class="on">')}</div><button class="nv pv" type="button" aria-label="Foto anterior" disabled>‹</button><button class="nv nx" type="button" aria-label="Foto siguiente">›</button>`:''}</div>
     <div class="bd"><h3><a href="carro/${esc(c.p)}/" style="text-decoration:none">${esc(c.marca)} ${esc(c.modelo)}</a></h3>
     <div class="specs"><span>${c.anio}</span><span>${Number(c.km).toLocaleString('es-CO')} km</span><span>${esc(c.trans)}</span><span>${esc(c.comb)}</span></div>
     <div class="price">${cop(c.precio)}</div>
@@ -504,6 +517,21 @@ function render(){
   $('#verMas').hidden=r.length<=shown;
 }
 render();
+
+// carrusel de fotos en las tarjetas: se desliza con el dedo o con las flechas; las fotos 2 a 8 se cargan al empezar a deslizar
+(()=>{const g=$('#grid');
+const load=sl=>{if(sl.dataset.ok)return;sl.dataset.ok=1;sl.querySelectorAll('img[data-src]').forEach(i=>{i.src=i.dataset.src;i.removeAttribute('data-src')})};
+const pre=sl=>{const i=sl.querySelector('img[data-src]');if(i){i.src=i.dataset.src;i.removeAttribute('data-src')}};
+const upd=sl=>{const ph=sl.parentNode,n=sl.children.length,k=Math.round(sl.scrollLeft/sl.clientWidth);
+ const c=ph.querySelector('.cnt');if(c)c.textContent=(k+1)+'/'+n;ph.querySelectorAll('.dots i').forEach((d,j)=>d.classList.toggle('on',j===k));
+ const pv=ph.querySelector('.pv'),nx=ph.querySelector('.nx');if(pv)pv.disabled=k<=0;if(nx)nx.disabled=k>=n-1};
+g.addEventListener('scroll',e=>{const sl=e.target;if(sl.classList&&sl.classList.contains('sl')){load(sl);upd(sl)}},{capture:true,passive:true});
+g.addEventListener('pointerover',e=>{const sl=e.target.closest&&e.target.closest('.ph')?.querySelector('.sl');if(sl)pre(sl)},{passive:true});
+g.addEventListener('touchstart',e=>{const sl=e.target.closest&&e.target.closest('.sl');if(sl)load(sl)},{passive:true});
+g.addEventListener('click',e=>{const b=e.target.closest('.nv');if(!b)return;e.preventDefault();const sl=b.parentNode.querySelector('.sl');load(sl);sl.scrollBy({left:(b.classList.contains('nx')?1:-1)*sl.clientWidth,behavior:'smooth'})});
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){pre(x.target);io.unobserve(x.target)}}),{rootMargin:'200px'});
+ new MutationObserver(()=>g.querySelectorAll('.sl').forEach(s=>io.observe(s))).observe(g,{childList:true});g.querySelectorAll('.sl').forEach(s=>io.observe(s))}
+})();
 
 // menú móvil
 

@@ -109,6 +109,19 @@ section,#inicio{scroll-margin-top:68px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .card .ph{display:block;aspect-ratio:4/3;background:var(--surface-2);position:relative}
 .card .ph img{width:100%;height:100%;object-fit:cover}
+.card .sl{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.card .sl::-webkit-scrollbar{display:none}
+.card .sl>a{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:block;background:var(--surface-2)}
+.card .sl img{display:block}
+.card .cnt{position:absolute;right:10px;top:10px;background:rgba(13,13,13,.78);border-radius:999px;font-size:12px;padding:2px 9px;font-variant-numeric:tabular-nums;pointer-events:none}
+.card .dots{position:absolute;left:0;right:0;bottom:9px;display:flex;justify-content:center;gap:5px;pointer-events:none}
+.card .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.45);transition:background .2s,transform .2s}
+.card .dots i.on{background:#fff;transform:scale(1.25)}
+.card .nv{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(13,13,13,.72);color:#fff;font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center;opacity:0;transition:opacity .2s}
+.card .nv.pv{left:8px}.card .nv.nx{right:8px}
+.card .ph:hover .nv,.card .nv:focus-visible{opacity:1}
+.card .nv[disabled]{display:none}
+@media (hover:none){.card .nv{display:none}}
 .tag{position:absolute;left:10px;top:10px;background:rgba(13,13,13,.85);border:1px solid var(--line);border-radius:999px;font-size:12px;padding:3px 10px}
 .card .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h3{margin:0;font-size:17px;font-weight:600;line-height:1.3}

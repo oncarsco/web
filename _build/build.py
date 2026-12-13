@@ -14,6 +14,9 @@ GA=analitica.ga_id(B); FB=analitica.fb_id(B)
 LL=json.load(open(B+'llaves.json')) if os.path.exists(B+'llaves.json') else {}
 for c in out: c['key']=LL.get(c['id'],c['id'])
 for c in out: c['p']=detalle.slug(c)
+det0=json.load(open(B+'detalles.json')) if os.path.exists(B+'detalles.json') else {}
+# g = fotos 2 a 8 de la galería (códigos de Mercado Libre) para el carrusel de la tarjeta; la 1 es la foto local.
+for c in out: c['g']=(det0.get(c['id'],{}).get('f') or [])[1:8]
 pub=[{k:v for k,v in c.items() if k not in('notas','key')} for c in out]
 tpl=open(B+'template.html').read()
 t=tpl.replace('/*CARS*/[]',json.dumps(pub,ensure_ascii=False)).replace('/*UPDATED*/',upd).replace('</head>',analitica.snippet(GA)+analitica.pixel(FB)+'</head>',1)
