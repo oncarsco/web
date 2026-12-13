@@ -366,30 +366,6 @@
 "Computadora de abordo"
 ]
 },
-"MCO-2429056985": {
-"f": [
-"622282-MCO115864984168_092026",
-"795793-MCO117329580275_092026",
-"782004-MCO117329001519_092026",
-"635566-MCO117328913277_092026",
-"864835-MCO115864982198_092026",
-"996677-MCO115864749068_092026",
-"949656-MCO115864952426_092026",
-"666880-MCO115864749114_092026"
-],
-"d": "Mazda CX-5 2017, usado, 82.000 km. Gris, versión Touring, motor 2.0 de 153 hp, transmisión automática, tracción delantera, dirección hidráulica, frenos ABS, aire acondicionado y airbag de pasajero. Tiene 5 puertas y capacidad para 5 ocupantes.",
-"v": "2.0 Touring At",
-"co": "Gris",
-"pl": "5",
-"tr": "Delantera",
-"pa": "5",
-"hp": "153 hp",
-"eq": [
-"Frenos ABS",
-"Airbag para conductor y pasajero",
-"Aire acondicionado"
-]
-},
 "MCO-2429057211": {
 "f": [
 "836295-MCO115514022608_082026",
@@ -951,7 +927,7 @@
 },
 "MCO-4727383480": {
 "f": [
-"842234-MCO121873737538_122026",
+"875402-MCO121874759752_122026",
 "961237-MCO123709412033_122026",
 "858747-MCO121874745646_122026",
 "722695-MCO121873737574_122026",
@@ -972,6 +948,55 @@
 "Airbag para conductor y pasajero",
 "Aire acondicionado",
 "Frenos ABS"
+]
+},
+"MCO-4727914290": {
+"f": [
+"966284-MCO121882465474_122026",
+"883610-MCO123717696021_122026",
+"766908-MCO123716750407_122026",
+"805786-MCO123716750391_122026",
+"879639-MCO123717813697_122026",
+"602465-MCO121882460900_122026",
+"813396-MCO123716750427_122026",
+"652885-MCO123716868817_122026"
+],
+"d": "Chevrolet Joy 2022, usado, 45000 km. Sedán plateado con motor 1.4 de 1400 cc y 98 hp, transmisión automática, dirección hidráulica y tracción delantera. Tiene frenos ABS, aire acondicionado, GPS y airbag para pasajero. Adecuado para uso diario y urbano.",
+"v": "1.4 Ltz",
+"co": "Plateado",
+"hp": "98 hp",
+"tr": "Delantera",
+"pa": "5",
+"pl": "",
+"ud": "",
+"eq": [
+"Frenos ABS",
+"Airbag para conductor y pasajero",
+"Aire acondicionado"
+]
+},
+"MCO-2441458973": {
+"f": [
+"937035-MCO121881893164_122026",
+"808971-MCO121880707356_122026",
+"911820-MCO123715822885_122026",
+"694469-MCO121880499624_122026",
+"818267-MCO121880707412_122026",
+"820735-MCO123715822949_122026",
+"852520-MCO123715852615_122026",
+"850563-MCO121881764762_122026"
+],
+"d": "Chevrolet Tracker 2018, usado, 65000 km, color plateado. Motor 1.8 gasolina, transmisión automática de 6 velocidades, tracción delantera, 5 puertas y capacidad para 5 pasajeros.\n\nPensada para 5 pasajeros y recorridos diarios. Cuenta con dirección electroasistida, frenos ABS y aire acondicionado.",
+"v": "1.8 Lt At",
+"co": "Plateado",
+"hp": "138 hp",
+"tr": "Delantera",
+"pa": "5",
+"pl": "",
+"ud": "Sí",
+"eq": [
+"Frenos ABS",
+"Aire acondicionado"
 ]
 }
 }
