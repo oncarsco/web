@@ -950,31 +950,6 @@
 "Frenos ABS"
 ]
 },
-"MCO-4727914290": {
-"f": [
-"966284-MCO121882465474_122026",
-"883610-MCO123717696021_122026",
-"766908-MCO123716750407_122026",
-"805786-MCO123716750391_122026",
-"879639-MCO123717813697_122026",
-"602465-MCO121882460900_122026",
-"813396-MCO123716750427_122026",
-"652885-MCO123716868817_122026"
-],
-"d": "Chevrolet Joy 1.4 LTZ 2022, hatchback de 5 puertas, color plateado, 45.000 km. Caja mecánica, motor 1.4 a gasolina de 98 hp, tracción delantera y dirección hidráulica. Equipado con aire acondicionado, frenos ABS, airbag de conductor y pasajero y pantalla con GPS. Un carro económico y práctico para el día a día en la ciudad: gasta poco, se parquea fácil y su mantenimiento es de bajo costo.",
-"v": "1.4 Ltz Mecánico",
-"co": "Plateado",
-"hp": "98 hp",
-"tr": "Delantera",
-"pa": "5",
-"pl": "",
-"ud": "",
-"eq": [
-"Frenos ABS",
-"Airbag para conductor y pasajero",
-"Aire acondicionado"
-]
-},
 "MCO-2441458973": {
 "f": [
 "937035-MCO121881893164_122026",
@@ -996,6 +971,31 @@
 "ud": "Sí",
 "eq": [
 "Frenos ABS",
+"Aire acondicionado"
+]
+},
+"MCO-2450790859": {
+"f": [
+"966284-MCO121882465474_122026",
+"883610-MCO123717696021_122026",
+"766908-MCO123716750407_122026",
+"805786-MCO123716750391_122026",
+"879639-MCO123717813697_122026",
+"602465-MCO121882460900_122026",
+"813396-MCO123716750427_122026",
+"652885-MCO123716868817_122026"
+],
+"d": "Chevrolet Joy 1.4 LTZ 2022, hatchback de 5 puertas, color plateado, 45.000 km. Caja mecánica, motor 1.4 a gasolina de 98 hp, tracción delantera y dirección hidráulica. Equipado con aire acondicionado, frenos ABS, airbag de conductor y pasajero y pantalla con GPS. Un carro económico y práctico para el día a día en la ciudad: gasta poco, se parquea fácil y su mantenimiento es de bajo costo.",
+"v": "1.4 Ltz Mecánico",
+"co": "Plateado",
+"hp": "98 hp",
+"tr": "Delantera",
+"pa": "5",
+"pl": "",
+"ud": "",
+"eq": [
+"Frenos ABS",
+"Airbag para conductor y pasajero",
 "Aire acondicionado"
 ]
 }
