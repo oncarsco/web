@@ -1,36 +1,41 @@
 {
 "MCO-2476258945": {
 "f": [
-"690880-MCO120328165068_112026",
-"997199-MCO120328165006_112026",
-"790915-MCO120328165132_112026",
-"929309-MCO122091861885_112026",
-"878079-MCO120327636612_112026",
-"871992-MCO120327577058_112026",
-"836231-MCO122091861999_112026",
-"963012-MCO122092740767_112026"
+"851285-MCO122420979394_122026",
+"864779-MCO124287322145_122026",
+"601207-MCO124287082031_122026",
+"951699-MCO122421085702_122026",
+"942253-MCO122421085712_122026",
+"683347-MCO122421322460_122026",
+"897829-MCO122421322466_122026",
+"651594-MCO124287317403_122026"
 ],
 "d": "Kia Sportage 2024 usada, 27000 km, gris. SUV 4x4 con motor 2.0 a gasolina y transmisión automática. Cuenta con un solo dueño y garantía de fábrica. Ideal para uso urbano y carretera, con 5 puertas y dirección electroasistida.",
-"v": "2.0 Desire AT 4x4",
+"v": "2.0 Desire At 4x4",
 "co": "Gris",
-"pl": "9",
-"ud": "Sí",
+"hp": "155 hp",
 "tr": "4x4",
 "pa": "5",
-"hp": "155 hp",
+"pl": "9",
+"ud": "Sí",
 "eq": [
 "Con cámara de reversa",
-"Llantas de aleación",
-"Aire acondicionado",
-"Vidrios eléctricos",
-"Climatizador",
+"AM/FM",
+"Entrada auxiliar",
+"Bluetooth",
 "Frenos ABS",
+"Airbag conductor",
 "Sensor de parqueo",
 "Airbag para conductor y pasajero",
+"Desempañador trasero",
 "Control de estabilidad",
 "Cierre centralizado de puertas",
 "Con garantía de fábrica",
-"Bluetooth"
+"Llantas de aleación",
+"Aire acondicionado",
+"Vidrios eléctricos",
+"Porta vasos",
+"Climatizador"
 ]
 },
 "MCO-2405924319": {
@@ -205,29 +210,6 @@
 "eq": [
 "Frenos ABS",
 "Airbag para conductor y pasajero",
-"Aire acondicionado"
-]
-},
-"MCO-4705487896": {
-"f": [
-"744106-MCO123273465121_122026",
-"636471-MCO123273993163_122026",
-"762278-MCO123273463209_122026",
-"612408-MCO123273993239_122026",
-"902556-MCO121461169366_122026",
-"750138-MCO123273696053_122026",
-"691132-MCO121461109964_122026",
-"661321-MCO123273993417_122026"
-],
-"d": "Volkswagen Polo Track 2024, usado, 31000 km. Hatchback plateado con motor 1.6 gasolina y transmisión mecánica. Tiene tracción delantera, frenos ABS y aire acondicionado, con 5 puertas para uso urbano y diario.",
-"v": "1.6",
-"co": "Plateado",
-"hp": "108 hp",
-"tr": "Delantera",
-"pa": "5",
-"pl": "9",
-"eq": [
-"Frenos ABS",
 "Aire acondicionado"
 ]
 },
@@ -457,46 +439,6 @@
 "Frenos ABS",
 "Airbag para conductor y pasajero",
 "Aire acondicionado"
-]
-},
-"MCO-2429032369": {
-"f": [
-"763184-MCO116618832566_092026",
-"709793-MCO116619096006_092026",
-"852231-MCO116629484528_092026",
-"632247-MCO118132408353_092026",
-"848169-MCO116619096126_092026",
-"874032-MCO116619007188_092026",
-"751707-MCO118132408499_092026",
-"696901-MCO116619096270_092026"
-],
-"d": "Chevrolet Tahoe 2022, usado, 50,000 km, color negro, motor 5.3 V8, transmisión automática y tracción 4x4. Tiene 5 puertas, techo corredizo, cámara de reversa, sensores de parqueo, control de estabilidad y tapicería de cuero.",
-"v": "5.3 V8 Z71 4Wd At",
-"co": "Negro",
-"ud": "Sí",
-"tr": "4x4",
-"eq": [
-"Con cámara de reversa",
-"Llantas de aleación",
-"Techo corredizo",
-"Porta equipaje en techo",
-"Alarma",
-"Bluetooth",
-"Entrada USB",
-"Tapizado de cuero",
-"Frenos ABS",
-"Luces con regulación automática",
-"Sensor de parqueo",
-"Airbag para conductor y pasajero",
-"Control de estabilidad",
-"Cierre centralizado de puertas",
-"Piloto automático",
-"Computadora de abordo",
-"Vidrios eléctricos",
-"Sensor de lluvia",
-"Apertura remota de baúl",
-"Comando remoto para radio en el volante",
-"Climatizador"
 ]
 },
 "MCO-2429045501": {
@@ -926,31 +868,6 @@
 "ud": "Sí",
 "eq": [
 "Frenos ABS",
-"Aire acondicionado"
-]
-},
-"MCO-2450790859": {
-"f": [
-"966284-MCO121882465474_122026",
-"883610-MCO123717696021_122026",
-"766908-MCO123716750407_122026",
-"805786-MCO123716750391_122026",
-"879639-MCO123717813697_122026",
-"602465-MCO121882460900_122026",
-"813396-MCO123716750427_122026",
-"652885-MCO123716868817_122026"
-],
-"d": "Chevrolet Joy 1.4 LTZ 2022, hatchback de 5 puertas, color plateado, 45.000 km. Caja mecánica, motor 1.4 a gasolina de 98 hp, tracción delantera y dirección hidráulica. Equipado con aire acondicionado, frenos ABS, airbag de conductor y pasajero y pantalla con GPS. Un carro económico y práctico para el día a día en la ciudad: gasta poco, se parquea fácil y su mantenimiento es de bajo costo.",
-"v": "1.4 Ltz Mecánico",
-"co": "Plateado",
-"hp": "98 hp",
-"tr": "Delantera",
-"pa": "5",
-"pl": "",
-"ud": "",
-"eq": [
-"Frenos ABS",
-"Airbag para conductor y pasajero",
 "Aire acondicionado"
 ]
 }

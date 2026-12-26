@@ -75,21 +75,6 @@
   "notas": "Características del vehículo:\n\nMarca: Toyota \nReferencia: Corolla Cross \nVersión:  SEG\nPrecio: $118.900.000\n\n- Modelo: 2022\n- Motor: 1,800\n- Kilometraje: 48.000\n- Transmisión: Automática \n- ⁠Cojinería: Cuero\n- ⁠Tipo de tracción:\n- ⁠Tipo de combustible: Híbrido \n- ⁠Placa: 9 Medellín \n- ⁠SOAT: Julio 2027\n- ⁠Tecno: Julio \n- ⁠Sunroof\n- ⁠Vidrios eléctricos\n- ⁠Cámara de reversa\n- ⁠Sensores de parqueo\n- ⁠Regulación volante\n- ⁠Apple Car Play\n- ⁠Retrovisores Eléctricos\n- Sin Repintados\n- ⁠Sin Reclamaciones\n- Ubicación: Poblado \n\nCONTACTO:\n\n📲 3166279204\n📲 3108111043"
  },
  {
-  "id": "MCO-2450790859",
-  "marca": "Chevrolet",
-  "modelo": "Joy 1.4 Ltz Mecánico",
-  "anio": 2022,
-  "km": 45000,
-  "precio": 44900000,
-  "tipo": "Automóvil",
-  "comb": "Gasolina",
-  "trans": "Mecánica",
-  "url": "https://carro.mercadolibre.com.co/MCO-2450790859-chevrolet-joy-2022-14-ltz-_JM",
-  "foto": "fotos/hq/MCO-2450790859.jpg",
-  "orden": 20261215,
-  "notas": "*Características del vehículo:*\n\nMarca: Chevrolet\nReferencia: Joy\nVersión: LTZ\nPrecio: $45’000.000\n\n- Modelo:  2022\n- Motor: 1400\n- Kilometraje: 45.000\n- Transmisión: Mecánica\n- ⁠Cojinería:  Cuero\n- ⁠Tipo de tracción: Delantera\n- ⁠Tipo de combustible: Gasolina\n- ⁠Placa: 1 Medellin\n- ⁠SOAT:  Abril 2027\n- ⁠Tecno: No\n- ⁠Sunroof: No\n- ⁠Vidrios eléctricos: Si\n- ⁠Cámara de reversa: No\n- ⁠Sensores de parqueo: No\n- ⁠Regulación volante:  si\n- ⁠Apple Car Play: No\n- ⁠Retrovisores Eléctricos: No\n- Repintados: Puerta piloto, izquierda, capó y Bomper \n- ⁠Reclamaciones: \n- Ubicación: Bello\n\nEn precio se baja hasta los 38’ le deben quedar a él\n*CONTACTO:*\n\n📲 3166279204\n📲 3002810584"
- },
- {
   "id": "MCO-2429057777",
   "marca": "Chevrolet",
   "modelo": "Equinox 1.5 Premier",
@@ -118,36 +103,6 @@
   "foto": "fotos/hq/MCO-2405924319.jpg",
   "orden": 20261129,
   "notas": "*Características del vehículo:*\n\nMarca: Ford\nReferencia: Escape \nVersión:  SE\nPrecio: $62’900.000\n\n- Modelo:  2019\n- Motor: 2000\n- Kilometraje: 71.000\n- Transmisión: Automatica \n- ⁠Cojinería:  Cuero\n- ⁠Tipo de tracción: Delantera \n- ⁠Tipo de combustible: Gasolina\n- ⁠Placa: 3 Medellin \n- ⁠SOAT:  junio 2027\n- ⁠Tecno:Agosto 2027\n- ⁠Sunroof: No\n- ⁠Vidrios eléctricos: Si\n- ⁠Cámara de reversa: Si\n- ⁠Sensores de parqueo: Si\n- ⁠Regulación volante:  Si\n- ⁠Apple Car Play: No\n- ⁠Retrovisores Eléctricos:  Si\n- Repintados: Capó, nave izquierda, Bomper delantero\n- ⁠Reclamaciones: Capó, nave izquierda, Bomper izquierdo delantero y vidrio trasero \n- Ubicación: Santa María de los Ángeles \n\n\n*CONTACTO:*\n\n📲 3166279204\n📲 3002810584\n\n\n- Nombre dueño: Jorge Iván Osorio \n- ⁠Celular: 3008102599"
- },
- {
-  "id": "MCO-2429032871",
-  "marca": "Toyota",
-  "modelo": "4runner 4.0 Sr5 Fl",
-  "anio": 2023,
-  "km": 38000,
-  "precio": 235000000,
-  "tipo": "SUV / Camioneta",
-  "comb": "Gasolina",
-  "trans": "Automática",
-  "url": "https://carro.mercadolibre.com.co/MCO-2429032871-toyota-4runner-40-sr5-fl-_JM",
-  "foto": "fotos/hq/MCO-2429032871.jpg",
-  "orden": 20261208,
-  "notas": ""
- },
- {
-  "id": "MCO-2429058425",
-  "marca": "Toyota",
-  "modelo": "4runner 4.0 Sr5 Fl",
-  "anio": 2015,
-  "km": 199700,
-  "precio": 144500000,
-  "tipo": "SUV / Camioneta",
-  "comb": "Gasolina",
-  "trans": "Automática",
-  "url": "https://carro.mercadolibre.com.co/MCO-2429058425-toyota-4runner-40-sr5-fl-_JM",
-  "foto": "fotos/hq/MCO-2429058425.jpg",
-  "orden": 20261208,
-  "notas": "Sin detalles"
  },
  {
   "id": "MCO-2429058793",
@@ -180,6 +135,21 @@
   "notas": "Soat Sept y tecno"
  },
  {
+  "id": "MCO-2429032871",
+  "marca": "Toyota",
+  "modelo": "4runner 4.0 Sr5 Fl",
+  "anio": 2023,
+  "km": 38000,
+  "precio": 235000000,
+  "tipo": "SUV / Camioneta",
+  "comb": "Gasolina",
+  "trans": "Automática",
+  "url": "https://carro.mercadolibre.com.co/MCO-2429032871-toyota-4runner-40-sr5-fl-_JM",
+  "foto": "fotos/hq/MCO-2429032871.jpg",
+  "orden": 20261208,
+  "notas": ""
+ },
+ {
   "id": "MCO-2429032921",
   "marca": "Kia",
   "modelo": "Picanto 1.0 Vibrant",
@@ -195,12 +165,27 @@
   "notas": "Soat enero 2027\nSin repintados ni reclamaciones"
  },
  {
+  "id": "MCO-2429058425",
+  "marca": "Toyota",
+  "modelo": "4runner 4.0 Sr5 Fl",
+  "anio": 2015,
+  "km": 199700,
+  "precio": 144500000,
+  "tipo": "SUV / Camioneta",
+  "comb": "Gasolina",
+  "trans": "Automática",
+  "url": "https://carro.mercadolibre.com.co/MCO-2429058425-toyota-4runner-40-sr5-fl-_JM",
+  "foto": "fotos/hq/MCO-2429058425.jpg",
+  "orden": 20261208,
+  "notas": "Sin detalles"
+ },
+ {
   "id": "MCO-2441458973",
   "marca": "Chevrolet",
   "modelo": "Tracker 1.8 Lt At",
   "anio": 2018,
   "km": 65000,
-  "precio": 47300000,
+  "precio": 44900000,
   "tipo": "SUV / Camioneta",
   "comb": "Gasolina",
   "trans": "Automática",
@@ -330,21 +315,6 @@
   "notas": "Soat 21 marzo\n3.0 biturbo."
  },
  {
-  "id": "MCO-2429033195",
-  "marca": "BMW",
-  "modelo": "X1 2.0 F48 Sdrive 18d",
-  "anio": 2017,
-  "km": 140000,
-  "precio": 67900000,
-  "tipo": "SUV / Camioneta",
-  "comb": "Diésel",
-  "trans": "Automática",
-  "url": "https://carro.mercadolibre.com.co/MCO-2429033195-bmw-x1-20-f48-sdrive-18d-_JM",
-  "foto": "fotos/hq/MCO-2429033195.jpg",
-  "orden": 20261208,
-  "notas": "Soat y tecno Junio 2027"
- },
- {
   "id": "MCO-2429045501",
   "marca": "Toyota",
   "modelo": "Land Cruiser Prado 2.8 Tx At8",
@@ -360,19 +330,19 @@
   "notas": "Soat Junio 2027"
  },
  {
-  "id": "MCO-2429032369",
-  "marca": "Chevrolet",
-  "modelo": "Tahoe 5.3 V8 Z71 4wd At",
-  "anio": 2022,
-  "km": 50000,
-  "precio": 215000000,
+  "id": "MCO-2429033195",
+  "marca": "BMW",
+  "modelo": "X1 2.0 F48 Sdrive 18d",
+  "anio": 2017,
+  "km": 140000,
+  "precio": 67900000,
   "tipo": "SUV / Camioneta",
-  "comb": "Gasolina",
+  "comb": "Diésel",
   "trans": "Automática",
-  "url": "https://carro.mercadolibre.com.co/MCO-2429032369-chevrolet-tahoe-z71-v8-2022-_JM",
-  "foto": "fotos/hq/MCO-2429032369.jpg",
+  "url": "https://carro.mercadolibre.com.co/MCO-2429033195-bmw-x1-20-f48-sdrive-18d-_JM",
+  "foto": "fotos/hq/MCO-2429033195.jpg",
   "orden": 20261208,
-  "notas": "Soat y tecno mayo 2027\nRepintados: Nave derecha y bumper trasero"
+  "notas": "Soat y tecno Junio 2027"
  },
  {
   "id": "MCO-2429059153",
@@ -495,34 +465,19 @@
   "notas": "Soat hasta noviembre, tecno hasta diciembre\nSe hizo restauración completa de pintura"
  },
  {
-  "id": "MCO-4705487896",
-  "marca": "Volkswagen",
-  "modelo": "Polo Track 1.6",
+  "id": "MCO-2476258945",
+  "marca": "Kia",
+  "modelo": "Sportage 2.0 Desire At 4x4",
   "anio": 2024,
-  "km": 31000,
-  "precio": 54900000,
-  "tipo": "Automóvil",
-  "comb": "Gasolina",
-  "trans": "Mecánica",
-  "url": "https://carro.mercadolibre.com.co/MCO-4705487896-volkswagen-polo-track-16-_JM",
-  "foto": "fotos/hq/MCO-4705487896.jpg",
-  "orden": 20261208,
-  "notas": ""
- },
- {
-  "id": "MCO-2429041639",
-  "marca": "Mercedes-Benz",
-  "modelo": "Clase Glc 2.0 300 4matic",
-  "anio": 2023,
-  "km": 25000,
-  "precio": 192900000,
+  "km": 27000,
+  "precio": 102000000,
   "tipo": "SUV / Camioneta",
-  "comb": "Híbrido ligero",
+  "comb": "Gasolina",
   "trans": "Automática",
-  "url": "https://carro.mercadolibre.com.co/MCO-2429041639-mercedes-benz-clase-glc-20-300-4matic-_JM",
-  "foto": "fotos/hq/MCO-2429041639.jpg",
-  "orden": 20261208,
-  "notas": "Soat Noviembre 2027\nSin reclamaciones ni repintados"
+  "url": "https://carro.mercadolibre.com.co/MCO-2476258945-kia-sportage-20-desire-at-4x4-_JM",
+  "foto": "fotos/hq/MCO-2476258945.jpg",
+  "orden": 20261221,
+  "notas": "Características del vehículo:\n\nMarca: Kia\nReferencia: Sportage \nVersión:  Desire 2.0 4x4\nPrecio: $105.900.000\n\n- Modelo:  2024\n- Motor: 2.000\n- Kilometraje: 27.000\n- Transmisión: Automática \n- ⁠Cojinería: Tela\n- ⁠Tipo de tracción: 4x4\n- ⁠Tipo de combustible: Gasolina\n- ⁠Placa: 9 Envigado\n- ⁠SOAT:  Marzo 2027\n- ⁠Tecno: N/A\n- ⁠Vidrios eléctricos\n- ⁠Cámara de reversa\n- ⁠Sensores de parqueo\n- ⁠Regulación volante\n- ⁠Apple Car Play\n- ⁠Retrovisores Eléctricos\n- Sin Repintados\n- ⁠Sin Reclamaciones\n- Ubicación: Poblado\nÚnico dueño"
  },
  {
   "id": "MCO-2429082583",
@@ -540,6 +495,21 @@
   "notas": "Hibrido, Sin reclamaciones, 4x2. \nSoat hasta enero 2027"
  },
  {
+  "id": "MCO-2429041639",
+  "marca": "Mercedes-Benz",
+  "modelo": "Clase Glc 2.0 300 4matic",
+  "anio": 2023,
+  "km": 25000,
+  "precio": 192900000,
+  "tipo": "SUV / Camioneta",
+  "comb": "Híbrido ligero",
+  "trans": "Automática",
+  "url": "https://carro.mercadolibre.com.co/MCO-2429041639-mercedes-benz-clase-glc-20-300-4matic-_JM",
+  "foto": "fotos/hq/MCO-2429041639.jpg",
+  "orden": 20261208,
+  "notas": "Soat Noviembre 2027\nSin reclamaciones ni repintados"
+ },
+ {
   "id": "MCO-2429045013",
   "marca": "Honda",
   "modelo": "City Hatchback 1.5 Lx",
@@ -553,20 +523,5 @@
   "foto": "fotos/hq/MCO-2429045013.jpg",
   "orden": 20261208,
   "notas": "Soat 24 sept\nsin reclamaciones"
- },
- {
-  "id": "MCO-2476258945",
-  "marca": "Kia",
-  "modelo": "Sportage 2.0 Desire At 4x4",
-  "anio": 2024,
-  "km": 27000,
-  "precio": 102000000,
-  "tipo": "SUV / Camioneta",
-  "comb": "Gasolina",
-  "trans": "Automática",
-  "url": "https://carro.mercadolibre.com.co/MCO-2476258945-kia-sportage-20-desire-at-4x4-_JM",
-  "foto": "fotos/hq/MCO-2476258945.jpg",
-  "orden": 20261121,
-  "notas": "Características del vehículo:\n\nMarca: Kia\nReferencia: Sportage \nVersión:  Desire 2.0 4x4\nPrecio: $105.900.000\n\n- Modelo:  2024\n- Motor: 2.000\n- Kilometraje: 27.000\n- Transmisión: Automática \n- ⁠Cojinería: Tela\n- ⁠Tipo de tracción: 4x4\n- ⁠Tipo de combustible: Gasolina\n- ⁠Placa: 9 Envigado\n- ⁠SOAT:  Marzo 2027\n- ⁠Tecno: N/A\n- ⁠Vidrios eléctricos\n- ⁠Cámara de reversa\n- ⁠Sensores de parqueo\n- ⁠Regulación volante\n- ⁠Apple Car Play\n- ⁠Retrovisores Eléctricos\n- Sin Repintados\n- ⁠Sin Reclamaciones\n- Ubicación: Poblado\nÚnico dueño"
  }
 ]
