@@ -15,21 +15,6 @@
   "notas": "Soat julio 2027 y tecno"
  },
  {
-  "id": "MCO-2508617831",
-  "marca": "Toyota",
-  "modelo": "Corolla Cross 1.8 Seg",
-  "anio": 2022,
-  "km": 48000,
-  "precio": 118900000,
-  "tipo": "SUV / Camioneta",
-  "comb": "Híbrido",
-  "trans": "Automática",
-  "url": "https://carro.mercadolibre.com.co/MCO-2508617831-toyota-corolla-cross-2022-hybrid-_JM",
-  "foto": "fotos/hq/MCO-2508617831.jpg",
-  "orden": 20261129,
-  "notas": "Características del vehículo:\n\nMarca: Toyota \nReferencia: Corolla Cross \nVersión:  SEG\nPrecio: $118.900.000\n\n- Modelo: 2022\n- Motor: 1,800\n- Kilometraje: 48.000\n- Transmisión: Automática \n- ⁠Cojinería: Cuero\n- ⁠Tipo de tracción:\n- ⁠Tipo de combustible: Híbrido \n- ⁠Placa: 9 Medellín \n- ⁠SOAT: Julio 2027\n- ⁠Tecno: Julio \n- ⁠Sunroof\n- ⁠Vidrios eléctricos\n- ⁠Cámara de reversa\n- ⁠Sensores de parqueo\n- ⁠Regulación volante\n- ⁠Apple Car Play\n- ⁠Retrovisores Eléctricos\n- Sin Repintados\n- ⁠Sin Reclamaciones\n- Ubicación: Poblado \n\nCONTACTO:\n\n📲 3166279204\n📲 3108111043"
- },
- {
   "id": "MCO-4705488206",
   "marca": "Ford",
   "modelo": "Escape 2.0 Se 4x2",
@@ -73,21 +58,6 @@
   "foto": "fotos/hq/MCO-2429057777.jpg",
   "orden": 20261208,
   "notas": "Soat abril 2027 sin repontados"
- },
- {
-  "id": "MCO-2508474617",
-  "marca": "Ford",
-  "modelo": "Escape 2.0 Se 4x2",
-  "anio": 2019,
-  "km": 71000,
-  "precio": 62900000,
-  "tipo": "SUV / Camioneta",
-  "comb": "Gasolina",
-  "trans": "Automática",
-  "url": "https://carro.mercadolibre.com.co/MCO-2508474617-ford-escape-20-se-4x2-_JM",
-  "foto": "fotos/hq/MCO-2508474617.jpg",
-  "orden": 20261129,
-  "notas": "*Características del vehículo:*\n\nMarca: Ford\nReferencia: Escape \nVersión:  SE\nPrecio: $62’900.000\n\n- Modelo:  2019\n- Motor: 2000\n- Kilometraje: 71.000\n- Transmisión: Automatica \n- ⁠Cojinería:  Cuero\n- ⁠Tipo de tracción: Delantera \n- ⁠Tipo de combustible: Gasolina\n- ⁠Placa: 3 Medellin \n- ⁠SOAT:  junio 2027\n- ⁠Tecno:Agosto 2027\n- ⁠Sunroof: No\n- ⁠Vidrios eléctricos: Si\n- ⁠Cámara de reversa: Si\n- ⁠Sensores de parqueo: Si\n- ⁠Regulación volante:  Si\n- ⁠Apple Car Play: No\n- ⁠Retrovisores Eléctricos:  Si\n- Repintados: Capó, nave izquierda, Bomper delantero\n- ⁠Reclamaciones: Capó, nave izquierda, Bomper izquierdo delantero y vidrio trasero \n- Ubicación: Santa María de los Ángeles \n\n\n*CONTACTO:*\n\n📲 3166279204\n📲 3002810584\n\n\n- Nombre dueño: Jorge Iván Osorio \n- ⁠Celular: 3008102599"
  },
  {
   "id": "MCO-4727383480",
@@ -260,7 +230,7 @@
   "modelo": "Explorer 3.0 St",
   "anio": 2022,
   "km": 50000,
-  "precio": 151900000,
+  "precio": 149000000,
   "tipo": "SUV / Camioneta",
   "comb": "Gasolina",
   "trans": "Automática",
@@ -390,21 +360,6 @@
   "notas": ""
  },
  {
-  "id": "MCO-2429045999",
-  "marca": "Toyota",
-  "modelo": "Yaris Cross 1.5 Hev Xs",
-  "anio": 2023,
-  "km": 52100,
-  "precio": 103900000,
-  "tipo": "SUV / Camioneta",
-  "comb": "Híbrido",
-  "trans": "Automática",
-  "url": "https://carro.mercadolibre.com.co/MCO-2429045999-toyota-yaris-cross-15-hev-xs-_JM",
-  "foto": "fotos/hq/MCO-2429045999.jpg",
-  "orden": 20261208,
-  "notas": "soat agosto 2027 \nsin repintados ni reclamaciones"
- },
- {
   "id": "MCO-4688004942",
   "marca": "Ford",
   "modelo": "Bronco Sport 2.0 Ecoboost Wildtrak 4x4",
@@ -523,5 +478,35 @@
   "foto": "fotos/hq/MCO-2429045013.jpg",
   "orden": 20261208,
   "notas": "Soat 24 sept\nsin reclamaciones"
+ },
+ {
+  "id": "MCO-2508617831",
+  "marca": "Toyota",
+  "modelo": "Corolla Cross 1.8 Seg",
+  "anio": 2022,
+  "km": 48000,
+  "precio": 118900000,
+  "tipo": "SUV / Camioneta",
+  "comb": "Híbrido",
+  "trans": "Automática",
+  "url": "https://carro.mercadolibre.com.co/MCO-2508617831-toyota-corolla-cross-2022-hybrid-_JM",
+  "foto": "fotos/hq/MCO-2508617831.jpg",
+  "orden": 20261129,
+  "notas": "Características del vehículo:\n\nMarca: Toyota \nReferencia: Corolla Cross \nVersión:  SEG\nPrecio: $118.900.000\n\n- Modelo: 2022\n- Motor: 1,800\n- Kilometraje: 48.000\n- Transmisión: Automática \n- ⁠Cojinería: Cuero\n- ⁠Tipo de tracción:\n- ⁠Tipo de combustible: Híbrido \n- ⁠Placa: 9 Medellín \n- ⁠SOAT: Julio 2027\n- ⁠Tecno: Julio \n- ⁠Sunroof\n- ⁠Vidrios eléctricos\n- ⁠Cámara de reversa\n- ⁠Sensores de parqueo\n- ⁠Regulación volante\n- ⁠Apple Car Play\n- ⁠Retrovisores Eléctricos\n- Sin Repintados\n- ⁠Sin Reclamaciones\n- Ubicación: Poblado \n\nCONTACTO:\n\n📲 3166279204\n📲 3108111043"
+ },
+ {
+  "id": "MCO-2508474617",
+  "marca": "Ford",
+  "modelo": "Escape 2.0 Se 4x2",
+  "anio": 2019,
+  "km": 71000,
+  "precio": 62900000,
+  "tipo": "SUV / Camioneta",
+  "comb": "Gasolina",
+  "trans": "Automática",
+  "url": "https://carro.mercadolibre.com.co/MCO-2508474617-ford-escape-20-se-4x2-_JM",
+  "foto": "fotos/hq/MCO-2508474617.jpg",
+  "orden": 20261129,
+  "notas": "*Características del vehículo:*\n\nMarca: Ford\nReferencia: Escape \nVersión:  SE\nPrecio: $62’900.000\n\n- Modelo:  2019\n- Motor: 2000\n- Kilometraje: 71.000\n- Transmisión: Automatica \n- ⁠Cojinería:  Cuero\n- ⁠Tipo de tracción: Delantera \n- ⁠Tipo de combustible: Gasolina\n- ⁠Placa: 3 Medellin \n- ⁠SOAT:  junio 2027\n- ⁠Tecno:Agosto 2027\n- ⁠Sunroof: No\n- ⁠Vidrios eléctricos: Si\n- ⁠Cámara de reversa: Si\n- ⁠Sensores de parqueo: Si\n- ⁠Regulación volante:  Si\n- ⁠Apple Car Play: No\n- ⁠Retrovisores Eléctricos:  Si\n- Repintados: Capó, nave izquierda, Bomper delantero\n- ⁠Reclamaciones: Capó, nave izquierda, Bomper izquierdo delantero y vidrio trasero \n- Ubicación: Santa María de los Ángeles \n\n\n*CONTACTO:*\n\n📲 3166279204\n📲 3002810584\n\n\n- Nombre dueño: Jorge Iván Osorio \n- ⁠Celular: 3008102599"
  }
 ]
